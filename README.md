@@ -1,3 +1,5 @@
+
+
 # 🏃‍♀️ JobsDash
 
 A powerful, real-time job scraping dashboard built with **Streamlit** and **jobspy**. This application allows users to search for job positions across multiple job boards simultaneously (coming soon), with an intuitive web interface and interactive results display.
@@ -28,7 +30,7 @@ git clone <repository-url>
 cd jobs-dashboard
 python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
-pip install -r requirements.txt
+pip install .
 streamlit run dashboard.py
 ```
 
