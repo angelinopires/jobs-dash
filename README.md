@@ -1,5 +1,7 @@
 # 🏃‍♀️ JobsDash
 
+> **Status: archived.** JobsDash was the first version of an idea that became [SeuTrampo](https://seutrampo.tech), a platform that shows remote tech jobs open to your country. I don't maintain this repo anymore. It's kept here as the v1: a Streamlit dashboard on top of `jobspy`, with Redis caching, a circuit breaker and rate limiting.
+
 A powerful, real-time job scraping dashboard built with **Streamlit** and **jobspy**. This application allows users to search for job positions across multiple job boards simultaneously (coming soon), with an intuitive web interface and interactive results display.
 
 ## 🛠️ Technology Stack
@@ -24,8 +26,8 @@ A powerful, real-time job scraping dashboard built with **Streamlit** and **jobs
 
 ### **Basic Setup**
 ```bash
-git clone <repository-url>
-cd jobs-dashboard
+git clone https://github.com/angelinopires/jobs-dash.git
+cd jobs-dash
 python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -60,6 +62,8 @@ Open `http://localhost:8501` in your browser.
 
 ## 🧪 Testing
 
+> **Known issue:** 3 tests fail on current dependencies (a hardcoded year and pandas `copy=False`, deprecated). Not fixed because the project is archived.
+
 This project uses **pytest** for fast, reliable unit testing with parallel execution and coverage reporting.
 
 ### **Quick Test Commands**
@@ -72,7 +76,7 @@ pytest -n auto
 pytest
 
 # Run specific test file
-pytest tests/test_dashboard.py -v
+pytest core/filters/tests -v
 
 # Run tests with coverage (optional)
 pytest --cov=. --cov-report=html
